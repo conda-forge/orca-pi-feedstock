@@ -11,7 +11,7 @@ Summary: Python interface for the quantum chemical ORCA software package
 
 Development: https://github.com/faccts/opi
 
-Documentation: https://www.faccts.de/docs/opi/2.0/docs
+Documentation: https://www.faccts.de/docs/opi/3.0/docs
 
 Current build status
 ====================
